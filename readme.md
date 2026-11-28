@@ -13,7 +13,7 @@ Let's say you have some text *"decrypt_effect.js examples!"* you want to unscram
 Using jQuery, simply create a jQuery object and call the custom **decrypt_effect** method that `decrypt.js` provides, passing in the actual text as an option:
 
 	$("h3").decrypt_effect({
-		decrypted_text: "decrypt_effect.js examples!";
+		decrypted_text: "decrypt_effect.js examples!"
 	});
 
 Then fire up your webpage, and watch the text magically unscramble in front of your eyes! Whoa!
@@ -42,7 +42,7 @@ You can pass in a custom speed (in milliseconds) for the decryption effect.
 
 	$("h3").decrypt_effect({
 		speed: 100,
-		decrypted_text: "decrypt_effect.js examples!";
+		decrypted_text: "decrypt_effect.js examples!"
 	});
 
 By default, the effect occurs in 30 milliseconds.

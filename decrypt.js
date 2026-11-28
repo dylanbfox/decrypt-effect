@@ -1,7 +1,7 @@
 (function($){
 	function shuffleArray(array) {
 	    for (var i = array.length - 1; i > 0; i--) {
-	        var random_i = Math.floor(Math.random() * i);
+	        var random_i = Math.floor(Math.random() * (i + 1));
 	        var temp = array[i];	        
 	        array[i] = array[random_i];
 	        array[random_i] = temp;
@@ -45,11 +45,12 @@
 				node.text(new_text);
 				z++;
 			} else {
+				clearInterval(decryptText);
 				if (options.callback) {
 					options.callback();
 				}
-				clearInterval(decryptText);
 			}
 		}, speed);
+		return this;
 	}
 })(jQuery);
